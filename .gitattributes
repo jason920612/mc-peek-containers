@@ -1,0 +1,6 @@
+# Normalize line endings: LF in the repo for everything text…
+* text=auto eol=lf
+# …except Windows batch files, which need CRLF.
+*.bat text eol=crlf
+# Treat jars as binary (never touch line endings).
+*.jar binary

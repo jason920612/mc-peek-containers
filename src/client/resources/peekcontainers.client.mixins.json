@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.jasonya.peekcontainers.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ClientLevelAccessor",
+		"ClientPacketListenerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

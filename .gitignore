@@ -1,0 +1,15 @@
+# Gradle / Loom
+.gradle/
+build/
+run/
+
+# Decompiled Minecraft sources (research only, not part of the mod)
+decompiled/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS / logs
+*.log
